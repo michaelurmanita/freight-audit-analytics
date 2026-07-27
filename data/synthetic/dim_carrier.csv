@@ -1,0 +1,16 @@
+carrier_id,carrier_name,primary_mode
+CAR-01,Kestrelway Air Cargo,AIR CARGO
+CAR-02,Altamar Air & Sea,AIR CARGO
+CAR-03,Bluewharf Container Lines,OCEAN FCL
+CAR-04,Tidecrest Ocean Group,OCEAN FCL
+CAR-05,Harbourlight Consolidators,OCEAN LCL
+CAR-06,Quayside Freight Services,OCEAN LCL
+CAR-07,Northgate Road Freight,TRUCKLOAD
+CAR-08,Ironvale Haulage,TRUCKLOAD
+CAR-09,Latitude Seven Logistics,LTL GROUND
+CAR-10,Cobalt Customs Partners,CUSTOMS BROKERAGE
+CAR-11,Peregrine Trade Brokers,CUSTOMS BROKERAGE
+CAR-12,Windrose Forwarding Group,CUSTOMS BROKERAGE
+CAR-13,Meridian 3PL Warehousing,WAREHOUSE
+CAR-14,Sundial Express Parcel,PARCEL EXPRESS
+CAR-15,Verdant Parcel Co,PARCEL EXPRESS

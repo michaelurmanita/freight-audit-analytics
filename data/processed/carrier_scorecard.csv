@@ -1,0 +1,14 @@
+carrier_id,volume,avg_approval,query_rate,error_rate,spend_usd,carrier_name
+CAR-01,134,3.448,0.291,0.082,608863.97,Kestrelway Air Cargo
+CAR-02,160,3.381,0.362,0.106,669736.39,Altamar Air & Sea
+CAR-03,135,4.237,0.311,0.081,805318.18,Bluewharf Container Lines
+CAR-04,142,4.162,0.345,0.056,768086.73,Tidecrest Ocean Group
+CAR-05,211,4.706,0.412,0.09,481871.64,Harbourlight Consolidators
+CAR-06,206,4.806,0.379,0.087,548363.38,Quayside Freight Services
+CAR-07,281,3.039,0.299,0.082,550112.68,Northgate Road Freight
+CAR-08,293,2.969,0.27,0.072,612473.81,Ironvale Haulage
+CAR-09,299,2.776,0.268,0.07,264123.28,Latitude Seven Logistics
+CAR-10,288,6.097,0.378,0.087,932362.55,Cobalt Customs Partners
+CAR-11,289,6.087,0.325,0.093,912589.1,Peregrine Trade Brokers
+CAR-12,247,6.17,0.429,0.109,777015.0,Windrose Forwarding Group
+CAR-13,201,3.602,0.239,0.09,261899.51,Meridian 3PL Warehousing

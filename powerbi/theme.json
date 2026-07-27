@@ -1,0 +1,126 @@
+{
+  "name": "Meridian Freight Ops",
+  "dataColors": [
+    "#1F3864",
+    "#2E75B6",
+    "#7EA6D9",
+    "#C99700",
+    "#7F7F7F",
+    "#4B7F52",
+    "#A6511F",
+    "#5B5EA6",
+    "#B0B0B0",
+    "#8C3A3A"
+  ],
+  "foreground": "#1A1A1A",
+  "foregroundNeutralSecondary": "#595959",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F5F6F8",
+  "backgroundNeutral": "#E8EAEE",
+  "tableAccent": "#1F3864",
+  "good": "#4B7F52",
+  "neutral": "#C99700",
+  "bad": "#8C3A3A",
+  "maximum": "#1F3864",
+  "center": "#C99700",
+  "minimum": "#8C3A3A",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#1A1A1A"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#1A1A1A"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#595959"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Light",
+      "fontSize": 32,
+      "color": "#1F3864"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": false }],
+        "visualHeader": [{ "show": false }],
+        "title": [
+          {
+            "show": true,
+            "alignment": "left",
+            "fontColor": { "solid": { "color": "#1A1A1A" } },
+            "fontSize": 12
+          }
+        ],
+        "categoryAxis": [
+          {
+            "showAxisTitle": false,
+            "gridlineShow": false,
+            "labelColor": { "solid": { "color": "#595959" } },
+            "fontSize": 9
+          }
+        ],
+        "valueAxis": [
+          {
+            "showAxisTitle": false,
+            "gridlineShow": true,
+            "gridlineColor": { "solid": { "color": "#E8EAEE" } },
+            "gridlineThickness": 1,
+            "labelColor": { "solid": { "color": "#595959" } },
+            "fontSize": 9
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "position": "TopCenter",
+            "showTitle": false,
+            "labelColor": { "solid": { "color": "#595959" } },
+            "fontSize": 9
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#1F3864" } }, "fontSize": 28 }],
+        "categoryLabels": [{ "color": { "solid": { "color": "#595959" } }, "fontSize": 10 }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#F5F6F8" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#F5F6F8" } } }],
+        "header": [{ "show": true, "fontColor": { "solid": { "color": "#1A1A1A" } }, "fontSize": 10 }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [{ "gridVertical": false, "gridHorizontal": true, "gridHorizontalColor": { "solid": { "color": "#E8EAEE" } }, "rowPadding": 4 }],
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "backColor": { "solid": { "color": "#1F3864" } }, "fontSize": 10 }],
+        "values": [{ "fontColor": { "solid": { "color": "#1A1A1A" } }, "fontSize": 10 }]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "backColor": { "solid": { "color": "#1F3864" } }, "fontSize": 10 }],
+        "values": [{ "fontColor": { "solid": { "color": "#1A1A1A" } }, "fontSize": 10 }],
+        "grid": [{ "gridVertical": false, "gridHorizontal": true, "rowPadding": 4 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#F5F6F8" } } }]
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+entity_id,entity_name,region,hub_city,country,currency,fx_to_usd
+MPS-ANZ,Meridian Power Systems ANZ,APAC,Sydney,Australia,AUD,0.66
+MPS-SEA,Meridian Power Systems SEA,APAC,Singapore,Singapore,SGD,0.74
+MPS-JPN,Meridian Power Systems Japan,APAC,Osaka,Japan,JPY,0.0067
+MPS-IND,Meridian Power Systems India,APAC,Pune,India,INR,0.012
+MPS-UKI,Meridian Power Systems UK & Ireland,EMEA,Manchester,United Kingdom,GBP,1.27
+MPS-DAC,Meridian Power Systems DACH,EMEA,Munich,Germany,EUR,1.08
+MPS-IBE,Meridian Power Systems Iberia,EMEA,Valencia,Spain,EUR,1.08
+MPS-MEX,Meridian Power Systems Americas,AMER,Monterrey,Mexico,MXN,0.055

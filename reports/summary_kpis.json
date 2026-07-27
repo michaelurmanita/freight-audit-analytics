@@ -1,0 +1,23 @@
+{
+  "period": "2026-01-05 to 2026-06-26",
+  "invoices_encoded": 3012,
+  "parcels_encoded": 4936,
+  "total_documents": 7948,
+  "line_items_processed": 13394,
+  "freight_spend_usd": 9074504,
+  "audited_entries": 1307,
+  "first_pass_accuracy_pct": 91.5,
+  "accuracy_h1_jan_pct": 90.2,
+  "accuracy_h1_jun_pct": 94.2,
+  "independence_pct": 67.0,
+  "median_approval_bd": 4.0,
+  "pct_approved_3bd": 39.6,
+  "encode_lag_peak_bd": 4.9,
+  "encode_lag_jun_bd": 1.5,
+  "approval_model_r2": 0.88,
+  "mrs_savings_identified_usd": 21011,
+  "mrs_savings_captured_usd": 9413,
+  "mrs_capture_rate_final_month_pct": 68.0,
+  "slowest_entity": "MPS DACH (extra compliance step)",
+  "fastest_entity": "MPS SEA"
+}
